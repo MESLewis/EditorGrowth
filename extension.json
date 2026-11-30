@@ -45,8 +45,11 @@
 	"ResourceModules": {
 		"ext.editorGrowth.singleEditTab": {
 			"styles": [
-				"single_edit_tab.less"
-			]
+				"single_edit_tab/single_edit_tab.less"
+			],
+			"skinStyles": {
+				"vector": "single_edit_tab/vector.less"
+			}
 		},
 		"ext.editorGrowth.editButtonProminence": {
 			"skinStyles": {

@@ -17,7 +17,10 @@ class Experiments {
 				'visual-only' => 1
 			],
 			'styles' => 'ext.editorGrowth.singleEditTab',
-			'script' => 'experiments/single_edit_tab.js',
+			'script' => 'experiments/single_edit_tab/single_edit_tab.js',
+			'messages' => [
+				'editorgrowth-editthispage'
+			],
 			'actions' => [
 				'edit_click' => self::EDIT_CLICK,
 			],

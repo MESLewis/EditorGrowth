@@ -1,0 +1,74 @@
+@import 'mediawiki.skin.variables.less';
+
+html.ext-editorgrowth-single-edit-tab-v1-visual-only body.action-view #p-views,
+html.ext-editorgrowth-single-edit-tab-v1-source-only body.action-view #p-views {
+	#ca-view,
+	#ca-watch,
+	#p-cactions {
+		display: none;
+	}
+
+	&,
+	#ca-edit,
+	#ca-ve-edit,
+	#ca-history,
+	#ca-edit a,
+	#ca-ve-edit a,
+	#ca-history a {
+		background-image: none;
+	}
+
+    #ca-edit,
+    #ca-ve-edit {
+        background: none;
+    }
+
+	#ca-edit a,
+	#ca-ve-edit a,
+	#ca-history a {
+		padding-top: 12px;
+	}
+
+	#ca-edit a,
+	#ca-ve-edit a {
+		color: @color-inverted-fixed;
+	}
+
+	#ca-edit a span,
+	#ca-ve-edit a span {
+		padding: 6px 8px;
+		border-radius: 6px;
+		background-color: @background-color-progressive;
+		font-size: @font-size-small;
+		font-weight: @font-weight-bold;
+	}
+
+	#ca-edit a:hover span,
+	#ca-ve-edit a:hover span {
+		background-color: @background-color-progressive--hover;
+	}
+
+	#ca-edit a span::before,
+	#ca-ve-edit a span::before,
+	#ca-history a span::before {
+		margin-right: 4px;
+		content: '';
+	}
+
+	#ca-edit a span::before,
+	#ca-ve-edit a span::before {
+		.cdx-mixin-css-icon(
+			@param-icon: @cdx-icon-edit,
+			@param-fill-color: currentcolor,
+			@param-size-icon: @size-icon-small,
+		);
+	}
+
+	#ca-history a span::before {
+		.cdx-mixin-css-icon(
+			@param-icon: @cdx-icon-history,
+			@param-fill-color: currentcolor,
+			@param-size-icon: @size-icon-small,
+		);
+	}
+}
