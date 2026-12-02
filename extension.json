@@ -50,13 +50,6 @@
 			"skinStyles": {
 				"vector": "single_edit_tab/vector.less"
 			}
-		},
-		"ext.editorGrowth.editButtonProminence": {
-			"skinStyles": {
-				"vector": "edit_button_prominence/vector.less",
-				"vector-2022": "edit_button_prominence/vector-2022.less",
-				"timeless": "edit_button_prominence/timeless.less"
-			}
 		}
 	},
 	"RestRoutes": [

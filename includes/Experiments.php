@@ -25,20 +25,6 @@ class Experiments {
 				'edit_click' => self::EDIT_CLICK,
 			],
 		],
-		'edit-button-prominence-v1' => [
-			'buckets' => [
-				'control' => 1,
-				'prominent' => 1
-			],
-			'styles' => 'ext.editorGrowth.editButtonProminence',
-			'script' => 'experiments/edit_button_prominence/scripts.js',
-			'messages' => [
-				'editorgrowth-editthispage'
-			],
-			'actions' => [
-				'edit_click' => self::EDIT_CLICK,
-			],
-		],
 	];
 
 	/** @return array<string,array> */
