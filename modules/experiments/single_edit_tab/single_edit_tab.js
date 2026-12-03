@@ -1,5 +1,8 @@
 // Change "edit source" into "edit"
 ( function () {
+	if ( document.documentElement.classList.contains('skin-minerva') ) {
+		return;
+	}
 	if (
 		document.documentElement.classList.contains('ext-editorgrowth-single-edit-tab-v1-source-only')
 		|| document.documentElement.classList.contains('ext-editorgrowth-single-edit-tab-v1-visual-only')

@@ -44,11 +44,11 @@
 	},
 	"ResourceModules": {
 		"ext.editorGrowth.singleEditTab": {
-			"styles": [
-				"single_edit_tab/single_edit_tab.less"
-			],
 			"skinStyles": {
-				"vector": "single_edit_tab/vector.less"
+				"vector": [
+					"single_edit_tab/vector.less",
+					"single_edit_tab/single_edit_tab.less"
+				]
 			}
 		}
 	},
